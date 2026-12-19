@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gîte Chez Jeanne à Argelès-Gazost (65) | Location vacances Hautes-Pyrénées</title>
+    <meta name="description" content="Louez le gîte Chez Jeanne (6 personnes, 3 chambres) à Lau-Balagnas / Argelès-Gazost au cœur des Hautes-Pyrénées. Proche Aquaparc, Parc Animalier, cols cyclistes et stations de ski. Note 4,7/5 Gîtes de France.">
+    <meta name="keywords" content="gite argeles gazost, location vacances hautes pyrenees, gite chez jeanne, lau balagnas, hebergement pyrenees 6 personnes, gites de france 65g195611, vacances famille pyrenees">
+    <meta name="author" content="Gîte Chez Jeanne">
+    <meta property="og:title" content="Gîte Chez Jeanne – Votre refuge familial au cœur des Pyrénées">
+    <meta property="og:description" content="Gîte 6 personnes (3 chambres doubles) climatisé avec balcon, ruisseau et équipement bébé à Argelès-Gazost / Lau-Balagnas. Dès 315€/semaine.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+
+    <!-- Données structurées SEO JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VacationRental",
+      "name": "Gîte Chez Jeanne",
+      "description": "Gîte familial de 6 personnes (3 chambres avec lits doubles 140x190) situé au 1er étage au cœur de la vallée d'Argelès-Gazost à Lau-Balagnas. Climatisation, Wi-Fi, balcon, ruisseau et équipement bébé.",
+      "url": "https://www.gites-de-france.com/fr/occitanie/hautes-pyrenees/chez-jeanne-65g195611",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Lau-Balagnas / Argelès-Gazost",
+        "postalCode": "65400",
+        "addressRegion": "Occitanie",
+        "addressCountry": "FR"
+      },
+      "occupancy": {
+        "@type": "QuantitativeValue",
+        "maxValue": 6
+      },
+      "numberOfBedrooms": 3,
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.7",
+        "reviewCount": "10",
+        "bestRating": "5"
+      },
+      "priceRange": "Dès 315€ / semaine"
+    }
+    </script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: '#FAF6F0',
+                        warmwhite: '#FFFDF9',
+                        terracotta: '#C86D51',
+                        'terracotta-dark': '#A9553B',
+                        forest: '#2F4F43',
+                        'forest-light': '#436B5B',
+                        wood: '#5C4033',
+                        sand: '#EADFD0'
+                    },
+                    fontFamily: {
+                        serif: ['Georgia', 'Cambria', 'Times New Roman', 'serif'],
+                        sans: ['system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="bg-cream text-wood font-sans antialiased selection:bg-terracotta selection:text-white">
+
+    <!-- Navigation -->
+    <header class="sticky top-0 z-50 bg-warmwhite/95 backdrop-blur-md border-b border-sand shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="#accueil" class="flex items-center space-x-2 group">
+                    <span class="w-10 h-10 rounded-full bg-forest text-warmwhite flex items-center justify-center shadow-sm group-hover:bg-terracotta transition">
+                        <i class="fa-solid fa-mountain-sun text-lg"></i>
+                    </span>
+                    <div>
+                        <span class="font-serif text-xl font-bold text-forest block leading-tight">Chez Jeanne</span>
+                        <span class="text-xs text-wood/70 tracking-wide uppercase">Gîte · Argelès-Gazost</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex items-center space-x-7 text-sm font-medium">
+                    <a href="#gite" class="text-wood hover:text-terracotta transition">Le Gîte</a>
+                    <a href="#equipements" class="text-wood hover:text-terracotta transition">Équipements</a>
+                    <a href="#activites" class="text-wood hover:text-terracotta transition">Activités & Territoire</a>
+                    <a href="#avis" class="text-wood hover:text-terracotta transition">Avis (4,7/5)</a>
+                    <a href="#tarifs" class="text-wood hover:text-terracotta transition">Tarifs</a>
+                    <a href="#contact" class="text-wood hover:text-terracotta transition">Contact</a>
+                    <a href="https://www.gites-de-france.com/fr/occitanie/hautes-pyrenees/chez-jeanne-65g195611?adults=2&children=2&infants=0" target="_blank" rel="noopener noreferrer"
+                       class="bg-terracotta hover:bg-terracotta-dark text-white px-5 py-2.5 rounded-full shadow-md transition transform hover:-translate-y-0.5">
+                        Réserver <i class="fa-solid fa-arrow-up-right-from-square ml-1 text-xs"></i>
+                    </a>
+                </nav>
+
+                <!-- Mobile Burger Button -->
+                <button id="menu-toggle" aria-label="Ouvrir le menu" class="md:hidden text-forest p-2 rounded-lg hover:bg-sand/50 transition">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-warmwhite border-t border-sand px-4 pt-3 pb-5 space-y-2 shadow-lg">
+            <a href="#gite" class="block py-2 px-3 rounded-lg hover:bg-sand/40 font-medium">Le Gîte</a>
+            <a href="#equipements" class="block py-2 px-3 rounded-lg hover:bg-sand/40 font-medium">Équipements</a>
+            <a href="#activites" class="block py-2 px-3 rounded-lg hover:bg-sand/40 font-medium">Activités & Territoire</a>
+            <a href="#avis" class="block py-2 px-3 rounded-lg hover:bg-sand/40 font-medium">Avis (4,7/5)</a>
+            <a href="#tarifs" class="block py-2 px-3 rounded-lg hover:bg-sand/40 font-medium">Tarifs</a>
+            <a href="#contact" class="block py-2 px-3 rounded-lg hover:bg-sand/40 font-medium">Contact</a>
+            <a href="https://www.gites-de-france.com/fr/occitanie/hautes-pyrenees/chez-jeanne-65g195611?adults=2&children=2&infants=0" target="_blank" rel="noopener noreferrer"
+               class="block text-center bg-terracotta text-white py-3 rounded-full font-semibold mt-3 shadow">
+                Réserver sur Gîtes de France
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="relative min-h-[82vh] flex items-center justify-center overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1800&q=80"
+             alt="Paysage des montagnes des Pyrénées près d'Argelès-Gazost"
+             onerror="this.src='https://placehold.co/1800x1000/2F4F43/FAF6F0?text=Pyrenees+Argeles-Gazost'"
+             class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-b from-forest/65 via-forest/45 to-forest/75"></div>
+
+        <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 text-center text-white py-20">
+            <span class="inline-flex items-center gap-2 bg-warmwhite/20 backdrop-blur-md border border-white/30 px-4 py-1.5 rounded-full text-sm font-medium mb-6">
+                <i class="fa-solid fa-star text-amber-300"></i>
+                4,7 / 5 sur Gîtes de France (10 avis vérifiés)
+            </span>
+            <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6 drop-shadow">
+                Votre refuge familial au cœur de la vallée d'Argelès-Gazost
+            </h1>
+            <p class="text-lg sm:text-xl text-cream/95 max-w-2xl mx-auto mb-10 leading-relaxed">
+                Un gîte chaleureux pour 6 personnes, bercé par le ruisseau, à 5 minutes à pied de l'Aquaparc et au carrefour des grands sites et cols des Hautes-Pyrénées.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="https://www.gites-de-france.com/fr/occitanie/hautes-pyrenees/chez-jeanne-65g195611?adults=2&children=2&infants=0" target="_blank" rel="noopener noreferrer"
+                   class="bg-terracotta hover:bg-terracotta-dark text-white px-8 py-4 rounded-full font-semibold text-lg shadow-xl transition transform hover:-translate-y-0.5">
+                    Voir les disponibilités
+                </a>
+                <a href="#activites"
+                   class="bg-warmwhite/95 hover:bg-white text-forest px-8 py-4 rounded-full font-semibold text-lg shadow-lg transition">
+                    Découvrir les activités
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Points Clés -->
+    <section class="relative z-20 -mt-12 max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="bg-warmwhite rounded-2xl shadow-xl border border-sand p-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+            <div class="space-y-1">
+                <i class="fa-solid fa-users text-2xl text-terracotta"></i>
+                <p class="font-bold text-forest text-lg">6 personnes</p>
+                <p class="text-xs text-wood/70">3 chambres doubles</p>
+            </div>
+            <div class="space-y-1">
+                <i class="fa-solid fa-water text-2xl text-terracotta"></i>
+                <p class="font-bold text-forest text-lg">Ruisseau & Balcon</p>
+                <p class="text-xs text-wood/70">Espace extérieur dédié</p>
+            </div>
+            <div class="space-y-1">
+                <i class="fa-solid fa-snowflake text-2xl text-terracotta"></i>
+                <p class="font-bold text-forest text-lg">Climatisation</p>
+                <p class="text-xs text-wood/70">Réversible & Wi-Fi</p>
+            </div>
+            <div class="space-y-1">
+                <i class="fa-solid fa-person-swimming text-2xl text-terracotta"></i>
+                <p class="font-bold text-forest text-lg">Aquaparc à 5 min</p>
+                <p class="text-xs text-wood/70">Accès facile à pied</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Présentation du Gîte -->
+    <section id="gite" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <span class="text-terracotta font-semibold tracking-wider uppercase text-sm">Bienvenue Chez Jeanne</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forest leading-tight">
+                    Une situation idéale pour rayonner dans les Hautes-Pyrénées
+                </h2>
+                <p class="text-wood/90 leading-relaxed">
+                    Voici une situation idéale pour tous ceux qui cherchent à rayonner, à satisfaire leur goût de découvertes et éveiller leur curiosité en prenant une destination différente chaque jour. Le gîte est au cœur de la vallée d'Argelès-Gazost, carrefour incontournable de départs vers les sites touristiques et stations de ski, regorgeant d'activités pour des séjours de partage en famille.
+                </p>
+                <p class="text-wood/90 leading-relaxed">
+                    Situé en étage dans la maison de la propriétaire (accès par escalier extérieur), ce véritable logement de vacances offre un agencement fonctionnel et agréable. La vie à la montagne, c'est aussi respirer le grand air, profiter de la douceur des étés et se laisser bercer par le ruisseau longeant la propriété.
+                </p>
+                <div class="grid sm:grid-cols-2 gap-4 pt-2">
+                    <div class="flex items-start gap-3 bg-warmwhite p-4 rounded-xl border border-sand">
+                        <i class="fa-solid fa-bed text-terracotta mt-1"></i>
+                        <div>
+                            <h3 class="font-semibold text-forest">3 Chambres confortables</h3>
+                            <p class="text-sm text-wood/75">1 lit double (140×190) dans chaque chambre</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3 bg-warmwhite p-4 rounded-xl border border-sand">
+                        <i class="fa-solid fa-baby-carriage text-terracotta mt-1"></i>
+                        <div>
+                            <h3 class="font-semibold text-forest">Tout pour bébé</h3>
+                            <p class="text-sm text-wood/75">Lit, chaise haute, baignoire, poussette canne</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+                <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=800&q=80"
+                     alt="Ambiance chaleureuse de montagne"
+                     onerror="this.src='https://placehold.co/600x400/2F4F43/FAF6F0?text=Ambiance+Montagne'"
+                     class="rounded-2xl shadow-lg object-cover h-64 w-full">
+                <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80"
+                     alt="Intérieur convivial et lumineux du gîte"
+                     onerror="this.src='https://placehold.co/600x400/C86D51/FAF6F0?text=Interieur+Gite'"
+                     class="rounded-2xl shadow-lg object-cover h-64 w-full mt-8">
+            </div>
+        </div>
+    </section>
+
+    <!-- Équipements -->
+    <section id="equipements" class="py-20 bg-warmwhite border-y border-sand">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-terracotta font-semibold tracking-wider uppercase text-sm">Confort & Sérénité</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forest mt-2">
+                    Tout ce qu'il faut pour un séjour réussi
+                </h2>
+                <p class="text-wood/80 mt-3">Arrivez les valises légères : les draps, le linge de maison et de toilette sont fournis !</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-cream p-7 rounded-2xl border border-sand shadow-sm">
+                    <div class="w-12 h-12 rounded-xl bg-forest/10 text-forest flex items-center justify-center mb-5 text-xl">
+                        <i class="fa-solid fa-couch"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-forest mb-3">Intérieur & Pièces de vie</h3>
+                    <ul class="space-y-2.5 text-sm text-wood/85">
+                        <li><i class="fa-solid fa-check text-terracotta mr-2"></i>1er étage (accès escalier extérieur)</li>
+                        <li><i class="fa-solid fa-check text-terracotta mr-2"></i>Salle à manger & coin détente</li>
+                        <li><i class="fa-solid fa-check text-terracotta mr-2"></i>Cuisine équipée fonctionnelle</li>
+                        <li><i class="fa-solid fa-check text-terracotta mr-2"></i>3 chambres (1 lit 140×190 chacune)</li>
+                        <li><i class="fa-solid fa-check text-terracotta mr-2"></i>Salle d'eau & WC indépendant</li>
+                    </ul>
+                </div>
+
+                <div class="bg-cream p-7 rounded-2xl border border-sand shadow-sm">
+                    <div class="w-12 h-12 rounded-xl bg-forest/10 text-forest flex items-center justify-center mb-5 text-xl">
+                        <i class="fa-solid fa-sun"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-forest mb-3">Extérieur & Cadre</h3>
+                    <ul class="space-y-2.5 text-sm text-wood/85">
+                        <li><i class="fa-solid fa-check text-terracotta mr-2"></i>Balcon privatif agréable</li>
+                        <li><i class="fa-solid fa-check text-terracotta mr-2"></i>Espace extérieur réservé</li>
+                        <li><i class="fa-solid fa-check text-terracotta mr-2"></i>Ruisseau longeant la propriété</li>
+                        <li><i class="fa-solid fa-check text-terracotta mr-2"></i>Terrain attenant non clos commun</li>
+                        <li><i class="fa-solid fa-check text-terracotta mr-2"></i>Au calme, en retrait de la route</li>
+                    </ul>
+                </div>
+
+                <div class="bg-cream p-7 rounded-2xl border border-sand shadow-sm">
+                    <div class="w-12 h-12 rounded-xl bg-forest/10 text-forest flex items-center justify-center mb-5 text-xl">
+                        <i class="fa-solid fa-wifi"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-forest mb-3">Services & Inclus</h3>
+                    <ul class="space-y-2.5 text-sm text-wood/85">
+                        <li><i class="fa-solid fa-check text-terracotta mr-2"></i>Wi-Fi gratuit inclus</li>
+                        <li><i class="fa-solid fa-check text-terracotta mr-2"></i>Climatisation réversible</li>
+                        <li><i class="fa-solid fa-check text-terracotta mr-2"></i>Chauffage électrique inclus</li>
+                        <li><i class="fa-solid fa-check text-terracotta mr-2"></i>Draps & linge fournis</li>
+                        <li><i class="fa-solid fa-check text-terracotta mr-2"></i>Kit bébé complet à disposition</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activités & Territoire -->
+    <section id="activites" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-10">
+            <span class="text-terracotta font-semibold tracking-wider uppercase text-sm">Autour du Gîte</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forest mt-2">
+                Un territoire d'aventures en toutes saisons
+            </h2>
+            <p class="text-wood/80 mt-3">
+                Que vous soyez en famille, cycliste passionné, randonneur ou amateur de glisse, la vallée d'Argelès-Gazost vous offre un terrain de jeu incomparable.
+            </p>
+        </div>
+
+        <!-- Filtres -->
+        <div class="flex flex-wrap justify-center gap-3 mb-12" id="activity-filters">
+            <button data-filter="all" class="filter-btn bg-forest text-white px-5 py-2 rounded-full text-sm font-medium shadow-sm transition cursor-pointer">
+                Tout voir
+            </button>
+            <button data-filter="famille" class="filter-btn bg-warmwhite hover:bg-sand/60 text-wood border border-sand px-5 py-2 rounded-full text-sm font-medium transition cursor-pointer">
+                <i class="fa-solid fa-child-reaching mr-1.5 text-terracotta"></i>Famille & Loisirs
+            </button>
+            <button data-filter="sport" class="filter-btn bg-warmwhite hover:bg-sand/60 text-wood border border-sand px-5 py-2 rounded-full text-sm font-medium transition cursor-pointer">
+                <i class="fa-solid fa-person-biking mr-1.5 text-terracotta"></i>Vélo & Rando
+            </button>
+            <button data-filter="ski" class="filter-btn bg-warmwhite hover:bg-sand/60 text-wood border border-sand px-5 py-2 rounded-full text-sm font-medium transition cursor-pointer">
+                <i class="fa-solid fa-person-skiing mr-1.5 text-terracotta"></i>Ski & Hiver
+            </button>
+        </div>
+
+        <!-- Grille d'activités -->
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7" id="activities-grid">
+            <!-- Famille & Loisirs -->
+            <article class="activity-card bg-warmwhite rounded-2xl overflow-hidden border border-sand shadow-sm hover:shadow-lg transition" data-category="famille">
+                <img src="https://images.unsplash.com/photo-1575429198097-0414ec08e8cd?auto=format&fit=crop&w=800&q=80" alt="Aquaparc Lau-Balagnas" onerror="this.src='https://placehold.co/600x400/2F4F43/FAF6F0?text=Aquaparc'" class="h-48 w-full object-cover">
+                <div class="p-6">
+                    <span class="text-xs font-semibold text-terracotta uppercase tracking-wide">À 5 min à pied</span>
+                    <h3 class="font-serif text-xl font-bold text-forest mt-1 mb-2">Aquaparc & Baignade</h3>
+                    <p class="text-sm text-wood/80 leading-relaxed">Idéal pour se rafraîchir en famille l'été, avec toboggans et bassins ludiques accessibles directement à pied depuis le gîte.</p>
+                </div>
+            </article>
+
+            <article class="activity-card bg-warmwhite rounded-2xl overflow-hidden border border-sand shadow-sm hover:shadow-lg transition" data-category="famille">
+                <img src="https://images.unsplash.com/photo-1548681528-6a5c45b66b42?auto=format&fit=crop&w=800&q=80" alt="Parc Animalier des Pyrénées" onerror="this.src='https://placehold.co/600x400/2F4F43/FAF6F0?text=Parc+Animalier'" class="h-48 w-full object-cover">
+                <div class="p-6">
+                    <span class="text-xs font-semibold text-terracotta uppercase tracking-wide">Incontournable</span>
+                    <h3 class="font-serif text-xl font-bold text-forest mt-1 mb-2">Parc Animalier des Pyrénées</h3>
+                    <p class="text-sm text-wood/80 leading-relaxed">Approchez et nourrissez les marmottes, observez ours, loups et isards dans un parc magnifique à quelques minutes.</p>
+                </div>
+            </article>
+
+            <article class="activity-card bg-warmwhite rounded-2xl overflow-hidden border border-sand shadow-sm hover:shadow-lg transition" data-category="famille">
+                <img src="https://images.unsplash.com/photo-1551085254-e96b210db58a?auto=format&fit=crop&w=800&q=80" alt="Donjon des Aigles à Beaucens" onerror="this.src='https://placehold.co/600x400/5C4033/FAF6F0?text=Donjon+des+Aigles'" class="h-48 w-full object-cover">
+                <div class="p-6">
+                    <span class="text-xs font-semibold text-terracotta uppercase tracking-wide">Spectacle & Histoire</span>
+                    <h3 class="font-serif text-xl font-bold text-forest mt-1 mb-2">Donjon des Aigles</h3>
+                    <p class="text-sm text-wood/80 leading-relaxed">Frôlez les rapaces lors d'un spectacle aérien inoubliable au cœur du château féodal de Beaucens.</p>
+                </div>
+            </article>
+
+            <article class="activity-card bg-warmwhite rounded-2xl overflow-hidden border border-sand shadow-sm hover:shadow-lg transition" data-category="famille">
+                <img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=800&q=80" alt="Parc Chloro'fil accrobranche et rafting" onerror="this.src='https://placehold.co/600x400/2F4F43/FAF6F0?text=Parc+Chlorofil'" class="h-48 w-full object-cover">
+                <div class="p-6">
+                    <span class="text-xs font-semibold text-terracotta uppercase tracking-wide">Sensations & Forêt</span>
+                    <h3 class="font-serif text-xl font-bold text-forest mt-1 mb-2">Parc Chloro'fil</h3>
+                    <p class="text-sm text-wood/80 leading-relaxed">Parcours accrobranche pour petits et grands, tyroliennes et descentes en rafting pour une journée pleine d'aventures.</p>
+                </div>
+            </article>
+
+            <article class="activity-card bg-warmwhite rounded-2xl overflow-hidden border border-sand shadow-sm hover:shadow-lg transition" data-category="famille">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="Pêche à la truite dans le Gave" onerror="this.src='https://placehold.co/600x400/2F4F43/FAF6F0?text=Peche+a+la+Truite'" class="h-48 w-full object-cover">
+                <div class="p-6">
+                    <span class="text-xs font-semibold text-terracotta uppercase tracking-wide">Nature & Détente</span>
+                    <h3 class="font-serif text-xl font-bold text-forest mt-1 mb-2">Pêche à la truite dans le Gave</h3>
+                    <p class="text-sm text-wood/80 leading-relaxed">Profitez des eaux vives des Pyrénées pour pratiquer la pêche à la truite en famille dans un cadre préservé tout proche.</p>
+                </div>
+            </article>
+
+            <!-- Vélo & Rando -->
+            <article class="activity-card bg-warmwhite rounded-2xl overflow-hidden border border-sand shadow-sm hover:shadow-lg transition" data-category="sport">
+                <img src="https://images.unsplash.com/photo-1541625602330-2277a4c46182?auto=format&fit=crop&w=800&q=80" alt="Cols mythiques cyclisme Pyrénées" onerror="this.src='https://placehold.co/600x400/C86D51/FAF6F0?text=Cols+Mythiques'" class="h-48 w-full object-cover">
+                <div class="p-6">
+                    <span class="text-xs font-semibold text-terracotta uppercase tracking-wide">Cyclisme & Voie Verte</span>
+                    <h3 class="font-serif text-xl font-bold text-forest mt-1 mb-2">Cols Mythiques & Voie Verte</h3>
+                    <p class="text-sm text-wood/80 leading-relaxed">Défiez le Tourmalet, l'Aubisque, le Soulor ou Hautacam, ou baladez-vous tranquillement sur la Voie Verte des Gaves.</p>
+                </div>
+            </article>
+
+            <article class="activity-card bg-warmwhite rounded-2xl overflow-hidden border border-sand shadow-sm hover:shadow-lg transition" data-category="sport">
+                <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=800&q=80" alt="Randonnées Cirque de Gavarnie et Lac de Gaube" onerror="this.src='https://placehold.co/600x400/2F4F43/FAF6F0?text=Randonnees+et+Grands+Sites'" class="h-48 w-full object-cover">
+                <div class="p-6">
+                    <span class="text-xs font-semibold text-terracotta uppercase tracking-wide">Grands Sites</span>
+                    <h3 class="font-serif text-xl font-bold text-forest mt-1 mb-2">Randonnées & Grands Sites</h3>
+                    <p class="text-sm text-wood/80 leading-relaxed">Partez à la découverte du Cirque de Gavarnie, du Pont d'Espagne et du Lac de Gaube sur des sentiers grandioses.</p>
+                </div>
+            </article>
+
+            <!-- Ski & Hiver -->
+            <article class="activity-card bg-warmwhite rounded-2xl overflow-hidden border border-sand shadow-sm hover:shadow-lg transition" data-category="ski">
+                <img src="https://images.unsplash.com/photo-1551524559-8af4e6624178?auto=format&fit=crop&w=800&q=80" alt="Stations de ski Hautes-Pyrénées" onerror="this.src='https://placehold.co/600x400/2F4F43/FAF6F0?text=Stations+de+Ski'" class="h-48 w-full object-cover">
+                <div class="p-6">
+                    <span class="text-xs font-semibold text-terracotta uppercase tracking-wide">Hiver & Neige</span>
+                    <h3 class="font-serif text-xl font-bold text-forest mt-1 mb-2">Stations de ski à proximité</h3>
+                    <p class="text-sm text-wood/80 leading-relaxed">Accès rapide aux stations de Hautacam, Cauterets, Luz-Ardiden et Grand Tourmalet pour le ski alpin, raquettes ou luge.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Avis des Voyageurs (Carrousel avec les 7 vrais avis Gîtes de France) -->
+    <section id="avis" class="py-20 bg-forest text-warmwhite">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+                <div>
+                    <span class="text-amber-300 font-semibold tracking-wider uppercase text-sm">Avis vérifiés Gîtes de France</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-2">
+                        Ce que nos hôtes ont adoré
+                    </h2>
+                </div>
+                <div class="flex items-center gap-4 bg-white/10 backdrop-blur-sm border border-white/20 px-6 py-4 rounded-2xl">
+                    <div class="text-4xl font-serif font-bold text-amber-300">4,7<span class="text-lg text-white/70">/5</span></div>
+                    <div class="text-sm">
+                        <div class="text-amber-300 space-x-0.5 mb-0.5">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <p class="font-semibold">Excellent · 10 avis</p>
+                        <p class="text-xs text-white/75">Note officielle Gîtes de France</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carrousel Container -->
+            <div class="relative">
+                <div class="overflow-hidden" id="reviews-viewport">
+                    <div class="flex transition-transform duration-500 ease-out" id="reviews-track">
+                        <!-- Avis 1 -->
+                        <div class="w-full md:w-1/2 lg:w-1/3 flex-shrink-0 p-3">
+                            <div class="bg-warmwhite text-wood rounded-2xl p-7 h-full flex flex-col justify-between shadow-lg">
+                                <div>
+                                    <div class="flex justify-between items-start mb-4">
+                                        <div class="text-amber-500 text-sm">
+                                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                        </div>
+                                        <span class="text-xs bg-forest/10 text-forest px-2.5 py-1 rounded-full font-medium">Vérifié</span>
+                                    </div>
+                                    <h3 class="font-serif text-lg font-bold text-forest mb-2">« Parfait »</h3>
+                                    <p class="text-sm text-wood/85 leading-relaxed italic">
+                                        « Accueil très agréable. Très beau cadre pour aller rayonner autour pour les randos. Je recommanderais cette location à un ami. »
+                                    </p>
+                                </div>
+                                <div class="mt-6 pt-4 border-t border-sand flex justify-between items-center text-xs text-wood/70">
+                                    <span class="font-bold text-forest text-sm">Famille</span>
+                                    <span>Séjour en famille · Août 2026</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Avis 2 -->
+                        <div class="w-full md:w-1/2 lg:w-1/3 flex-shrink-0 p-3">
+                            <div class="bg-warmwhite text-wood rounded-2xl p-7 h-full flex flex-col justify-between shadow-lg">
+                                <div>
+                                    <div class="flex justify-between items-start mb-4">
+                                        <div class="text-amber-500 text-sm">
+                                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                        </div>
+                                        <span class="text-xs bg-forest/10 text-forest px-2.5 py-1 rounded-full font-medium">Vérifié</span>
+                                    </div>
+                                    <h3 class="font-serif text-lg font-bold text-forest mb-2">« Excellent séjour à Lau Balagnas »</h3>
+                                    <p class="text-sm text-wood/85 leading-relaxed italic">
+                                        « Nous avons passé une très bonne semaine ! Tout a été parfait, le logement correspondait parfaitement à nos attentes, nous reviendrons avec plaisir ! »
+                                    </p>
+                                </div>
+                                <div class="mt-6 pt-4 border-t border-sand flex justify-between items-center text-xs text-wood/70">
+                                    <span class="font-bold text-forest text-sm">Céline</span>
+                                    <span>Séjour en famille · Juillet 2026</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Avis 3 -->
+                        <div class="w-full md:w-1/2 lg:w-1/3 flex-shrink-0 p-3">
+                            <div class="bg-warmwhite text-wood rounded-2xl p-7 h-full flex flex-col justify-between shadow-lg">
+                                <div>
+                                    <div class="flex justify-between items-start mb-4">
+                                        <div class="text-amber-500 text-sm">
+                                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                        </div>
+                                        <span class="text-xs bg-forest/10 text-forest px-2.5 py-1 rounded-full font-medium">Vérifié</span>
+                                    </div>
+                                    <h3 class="font-serif text-lg font-bold text-forest mb-2">« Séjour agréable »</h3>
+                                    <p class="text-sm text-wood/85 leading-relaxed italic">
+                                        « Séjour agréable et calme avec une belle vue. Nous avons apprécié la climatisation par cette canicule. Propriétaire très accueillante et le gîte bien équipé. Très bon emplacement. »
+                                    </p>
+                                </div>
+                                <div class="mt-6 pt-4 border-t border-sand flex justify-between items-center text-xs text-wood/70">
+                                    <span class="font-bold text-forest text-sm">Bibi 80</span>
+                                    <span>Séjour en couple · Juin 2026</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Avis 4 -->
+                        <div class="w-full md:w-1/2 lg:w-1/3 flex-shrink-0 p-3">
+                            <div class="bg-warmwhite text-wood rounded-2xl p-7 h-full flex flex-col justify-between shadow-lg">
+                                <div>
+                                    <div class="flex justify-between items-start mb-4">
+                                        <div class="text-amber-500 text-sm">
+                                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                        </div>
+                                        <span class="text-xs bg-forest/10 text-forest px-2.5 py-1 rounded-full font-medium">Vérifié</span>
+                                    </div>
+                                    <h3 class="font-serif text-lg font-bold text-forest mb-2">« Bon pour le moral »</h3>
+                                    <p class="text-sm text-wood/85 leading-relaxed italic">
+                                        « Cela fait plusieurs fois que je loue cette maison en pleine saison comme hors saison. L'accueil de la propriétaire ainsi que de son fils est rassurant. Location pas loin de toutes sortes de magasins. »
+                                    </p>
+                                </div>
+                                <div class="mt-6 pt-4 border-t border-sand flex justify-between items-center text-xs text-wood/70">
+                                    <span class="font-bold text-forest text-sm">Repos</span>
+                                    <span>Séjour en famille · Mai 2026</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Avis 5 -->
+                        <div class="w-full md:w-1/2 lg:w-1/3 flex-shrink-0 p-3">
+                            <div class="bg-warmwhite text-wood rounded-2xl p-7 h-full flex flex-col justify-between shadow-lg">
+                                <div>
+                                    <div class="flex justify-between items-start mb-4">
+                                        <div class="text-amber-500 text-sm">
+                                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                        </div>
+                                        <span class="text-xs bg-forest/10 text-forest px-2.5 py-1 rounded-full font-medium">Vérifié</span>
+                                    </div>
+                                    <h3 class="font-serif text-lg font-bold text-forest mb-2">« Déconnexion totale »</h3>
+                                    <p class="text-sm text-wood/85 leading-relaxed italic">
+                                        « Nous venons depuis plusieurs années et nous sommes toujours aussi contents de retrouver ce havre de paix, une déconnexion totale dans le calme, une vue splendide, la coulée verte est un plus. »
+                                    </p>
+                                </div>
+                                <div class="mt-6 pt-4 border-t border-sand flex justify-between items-center text-xs text-wood/70">
+                                    <span class="font-bold text-forest text-sm">Déconnexion totale</span>
+                                    <span>Séjour en famille · Mars 2026</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Avis 6 -->
+                        <div class="w-full md:w-1/2 lg:w-1/3 flex-shrink-0 p-3">
+                            <div class="bg-warmwhite text-wood rounded-2xl p-7 h-full flex flex-col justify-between shadow-lg">
+                                <div>
+                                    <div class="flex justify-between items-start mb-4">
+                                        <div class="text-amber-500 text-sm">
+                                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                        </div>
+                                        <span class="text-xs bg-forest/10 text-forest px-2.5 py-1 rounded-full font-medium">Vérifié</span>
+                                    </div>
+                                    <h3 class="font-serif text-lg font-bold text-forest mb-2">« Un très bon souvenir »</h3>
+                                    <p class="text-sm text-wood/85 leading-relaxed italic">
+                                        « Le logement est conforme à la description, l'électroménager est récent, tout fonctionne bien et l'emplacement est idéal pour rayonner autour. Très bon accueil. »
+                                    </p>
+                                </div>
+                                <div class="mt-6 pt-4 border-t border-sand flex justify-between items-center text-xs text-wood/70">
+                                    <span class="font-bold text-forest text-sm">Isa</span>
+                                    <span>Séjour en famille · Août 2025</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Avis 7 -->
+                        <div class="w-full md:w-1/2 lg:w-1/3 flex-shrink-0 p-3">
+                            <div class="bg-warmwhite text-wood rounded-2xl p-7 h-full flex flex-col justify-between shadow-lg">
+                                <div>
+                                    <div class="flex justify-between items-start mb-4">
+                                        <div class="text-amber-500 text-sm">
+                                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                        </div>
+                                        <span class="text-xs bg-forest/10 text-forest px-2.5 py-1 rounded-full font-medium">Vérifié</span>
+                                    </div>
+                                    <h3 class="font-serif text-lg font-bold text-forest mb-2">« Agréable séjour »</h3>
+                                    <p class="text-sm text-wood/85 leading-relaxed italic">
+                                        « Nous avons passé cinq nuits dans cette maison avec mes beaux-parents, ma fille et moi. Notre hôte, Jeanne, a été très accueillante et attentive. Nous avons adoré notre séjour. »
+                                    </p>
+                                </div>
+                                <div class="mt-6 pt-4 border-t border-sand flex justify-between items-center text-xs text-wood/70">
+                                    <span class="font-bold text-forest text-sm">Nathalie</span>
+                                    <span>Séjour en famille · Déc. 2024</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Flèches et Pagination -->
+                <div class="flex items-center justify-center gap-6 mt-8">
+                    <button id="prev-review" aria-label="Avis précédent" class="w-11 h-11 rounded-full bg-white/15 hover:bg-terracotta text-white flex items-center justify-center transition shadow cursor-pointer">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <div id="review-dots" class="flex gap-2"></div>
+                    <button id="next-review" aria-label="Avis suivant" class="w-11 h-11 rounded-full bg-white/15 hover:bg-terracotta text-white flex items-center justify-center transition shadow cursor-pointer">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="text-center mt-10">
+                <a href="https://www.gites-de-france.com/fr/occitanie/hautes-pyrenees/chez-jeanne-65g195611?adults=2&children=2&infants=0" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-2 text-amber-200 hover:text-white underline underline-offset-4 text-sm font-medium transition">
+                    Consulter tous les avis sur Gîtes de France <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tarifs -->
+    <section id="tarifs" class="py-20 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+            <span class="text-terracotta font-semibold tracking-wider uppercase text-sm">Tarifs Indicatifs</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forest mt-2">
+                Des fourchettes adaptées à chaque saison
+            </h2>
+            <p class="text-wood/80 mt-3">
+                Les tarifs varient selon la période de l'année et les vacances scolaires. Consultez le calendrier officiel Gîtes de France pour obtenir le prix exact de vos dates.
+            </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            <div class="bg-warmwhite border border-sand rounded-2xl p-8 text-center shadow-sm">
+                <h3 class="font-serif text-xl font-bold text-forest">Basse Saison</h3>
+                <p class="text-xs text-wood/70 mt-1 mb-5">Automne, Printemps hors vacances</p>
+                <p class="text-3xl font-bold text-terracotta">dès 315 €</p>
+                <p class="text-xs text-wood/70 mt-1">la semaine (fourchette indicative)</p>
+                <p class="text-sm text-wood/80 mt-5">Idéal pour le calme, les randonnées douces et la découverte de la vallée.</p>
+            </div>
+
+            <div class="bg-warmwhite border-2 border-terracotta rounded-2xl p-8 text-center shadow-lg relative">
+                <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-terracotta text-white text-xs font-bold px-3 py-1 rounded-full uppercase">Populaire</span>
+                <h3 class="font-serif text-xl font-bold text-forest">Moyenne & Haute Saison</h3>
+                <p class="text-xs text-wood/70 mt-1 mb-5">Vacances scolaires, Été & Hiver</p>
+                <p class="text-3xl font-bold text-terracotta">390 € – 650 €</p>
+                <p class="text-xs text-wood/70 mt-1">la semaine selon période</p>
+                <p class="text-sm text-wood/80 mt-5">Parfait pour profiter de l'Aquaparc, des cols ou des stations de ski.</p>
+            </div>
+        </div>
+
+        <div class="mt-8 bg-sand/50 rounded-xl p-5 text-center text-sm text-wood/90">
+            <i class="fa-solid fa-shield-halved text-forest mr-2"></i>
+            <strong>Caution :</strong> 200 € (particulier / professionnel) · Chauffage électrique, Wi-Fi, draps et linge de toilette <strong>inclus</strong>.
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 bg-warmwhite border-t border-sand">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-start">
+                <div>
+                    <span class="text-terracotta font-semibold tracking-wider uppercase text-sm">Nous contacter</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forest mt-2 mb-5">
+                        Une question avant de réserver ?
+                    </h2>
+                    <p class="text-wood/85 leading-relaxed mb-6">
+                        Écrivez-nous pour toute précision sur le gîte, l'équipement bébé ou les activités autour d'Argelès-Gazost. Pour bloquer vos dates en toute sécurité, passez directement par notre annonce Gîtes de France.
+                    </p>
+                    <div class="space-y-4 text-sm">
+                        <div class="flex items-center gap-3">
+                            <span class="w-10 h-10 rounded-full bg-cream border border-sand flex items-center justify-center text-terracotta">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </span>
+                            <span>Lau-Balagnas / Vallée d'Argelès-Gazost (65400), Hautes-Pyrénées</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <span class="w-10 h-10 rounded-full bg-cream border border-sand flex items-center justify-center text-terracotta">
+                                <i class="fa-solid fa-certificate"></i>
+                            </span>
+                            <span>Référence Gîtes de France : <strong>65G195611</strong></span>
+                        </div>
+                    </div>
+                    <a href="https://www.gites-de-france.com/fr/occitanie/hautes-pyrenees/chez-jeanne-65g195611?adults=2&children=2&infants=0" target="_blank" rel="noopener noreferrer"
+                       class="mt-8 inline-flex items-center gap-2 bg-forest hover:bg-forest-light text-white px-7 py-3.5 rounded-full font-semibold shadow-md transition">
+                        Réserver sur Gîtes de France <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                    </a>
+                </div>
+
+                <form id="contact-form" class="bg-cream p-7 rounded-2xl border border-sand shadow-sm space-y-4">
+                    <div>
+                        <label for="name" class="block text-sm font-semibold text-forest mb-1">Nom & Prénom</label>
+                        <input type="text" id="name" required placeholder="Ex : Marie Dupont"
+                               class="w-full px-4 py-3 rounded-xl border border-sand bg-warmwhite focus:outline-none focus:ring-2 focus:ring-terracotta/50">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-semibold text-forest mb-1">Votre e-mail</label>
+                        <input type="email" id="email" required placeholder="marie@exemple.fr"
+                               class="w-full px-4 py-3 rounded-xl border border-sand bg-warmwhite focus:outline-none focus:ring-2 focus:ring-terracotta/50">
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-semibold text-forest mb-1">Votre message</label>
+                        <textarea id="message" rows="4" required placeholder="Dates souhaitées, nombre de personnes, questions..."
+                                  class="w-full px-4 py-3 rounded-xl border border-sand bg-warmwhite focus:outline-none focus:ring-2 focus:ring-terracotta/50"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-terracotta hover:bg-terracotta-dark text-white font-semibold py-3.5 rounded-xl shadow transition cursor-pointer">
+                        Envoyer mon message
+                    </button>
+                    <p id="form-feedback" class="hidden text-sm text-forest font-medium text-center pt-2">
+                        Merci ! Votre message a bien été enregistré (pensez à relier un service d'e-mail comme Formspree lors de la mise en ligne).
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-forest text-cream/80 py-10 text-center text-sm">
+        <div class="max-w-7xl mx-auto px-4 space-y-2">
+            <p class="font-serif text-lg text-white font-bold">Gîte Chez Jeanne · Argelès-Gazost</p>
+            <p>Vallée des Gaves · Hautes-Pyrénées · Occitanie</p>
+            <p class="text-xs text-cream/60 pt-2">© 2026 Gîte Chez Jeanne — Tous droits réservés. Images d'illustration.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts Interactifs -->
+    <script>
+        // Menu Mobile
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Filtres d'activités
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const activityCards = document.querySelectorAll('.activity-card');
+
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const filter = btn.dataset.filter;
+                filterButtons.forEach(b => {
+                    b.classList.remove('bg-forest', 'text-white');
+                    b.classList.add('bg-warmwhite', 'text-wood', 'border', 'border-sand');
+                });
+                btn.classList.add('bg-forest', 'text-white');
+                btn.classList.remove('bg-warmwhite', 'text-wood', 'border', 'border-sand');
+
+                activityCards.forEach(card => {
+                    if (filter === 'all' || card.dataset.category === filter) {
+                        card.classList.remove('hidden');
+                    } else {
+                        card.classList.add('hidden');
+                    }
+                });
+            });
+        });
+
+        // Carrousel d'avis
+        const track = document.getElementById('reviews-track');
+        const prevBtn = document.getElementById('prev-review');
+        const nextBtn = document.getElementById('next-review');
+        const dotsContainer = document.getElementById('review-dots');
+        const totalReviews = track.children.length;
+        let currentIndex = 0;
+        let autoSlideTimer;
+
+        function getVisibleCount() {
+            if (window.innerWidth >= 1024) return 3;
+            if (window.innerWidth >= 768) return 2;
+            return 1;
+        }
+
+        function getMaxIndex() {
+            return Math.max(0, totalReviews - getVisibleCount());
+        }
+
+        function renderDots() {
+            dotsContainer.innerHTML = '';
+            const count = getMaxIndex() + 1;
+            for (let i = 0; i < count; i++) {
+                const dot = document.createElement('button');
+                dot.setAttribute('aria-label', `Aller à l'avis ${i + 1}`);
+                dot.className = `h-2.5 rounded-full transition-all cursor-pointer ${i === currentIndex ? 'w-7 bg-amber-300' : 'w-2.5 bg-white/40 hover:bg-white/70'}`;
+                dot.addEventListener('click', () => {
+                    currentIndex = i;
+                    updateCarousel();
+                });
+                dotsContainer.appendChild(dot);
+            }
+        }
+
+        function updateCarousel() {
+            const visible = getVisibleCount();
+            const maxIdx = getMaxIndex();
+            if (currentIndex > maxIdx) currentIndex = 0;
+            if (currentIndex < 0) currentIndex = maxIdx;
+            const shiftPercent = (100 / visible) * currentIndex;
+            track.style.transform = `translateX(-${shiftPercent}%)`;
+            renderDots();
+        }
+
+        prevBtn.addEventListener('click', () => { currentIndex--; updateCarousel(); });
+        nextBtn.addEventListener('click', () => { currentIndex++; updateCarousel(); });
+
+        function startAutoSlide() {
+            autoSlideTimer = setInterval(() => {
+                currentIndex = currentIndex >= getMaxIndex() ? 0 : currentIndex + 1;
+                updateCarousel();
+            }, 5000);
+        }
+
+        const viewport = document.getElementById('reviews-viewport');
+        viewport.addEventListener('mouseenter', () => clearInterval(autoSlideTimer));
+        viewport.addEventListener('mouseleave', startAutoSlide);
+        window.addEventListener('resize', updateCarousel);
+
+        updateCarousel();
+        startAutoSlide();
+
+        // Formulaire de contact
+        const contactForm = document.getElementById('contact-form');
+        const formFeedback = document.getElementById('form-feedback');
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            formFeedback.classList.remove('hidden');
+            contactForm.reset();
+        });
+    </script>
+</body>
+</html>
